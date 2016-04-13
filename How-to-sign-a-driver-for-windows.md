@@ -1,7 +1,7 @@
 ## Overview
 1. Obtaining a driver signing certificate from GoDaddy (or Globalsign Verisign)
-   a. generate a Certificate Signing Request (CSR) and private key
-   b. download certificate file (.spc)
+   1. generate a Certificate Signing Request (CSR) and private key
+   2. download certificate file (.spc)
 2. Generate pvk file, pfx file and cer file
 3. Use signtool to sign the driver
 
@@ -14,7 +14,7 @@
 ```
 set OPENSSL_CONF=c:\tools\openssl.cnf
 ```
-Reference - [https://www.godaddy.com/help/openssl-generate-csr-for-code-or-driver-signing-certificate-7282]()
+Reference - https://www.godaddy.com/help/openssl-generate-csr-for-code-or-driver-signing-certificate-7282
 ### Generate a Certificate Signing Request (CSR)
 ```
 openssl
@@ -22,7 +22,7 @@ req -out CSR.csr -new -newkey rsa:2048 -nodes -keyout private.key
 ```
 OpenSSL creates your certificate signing request (CSR.csr) in the directory where you installed the application. You'll need to locate it and open it in a text editor to complete the request for your code signing certificate.
 
-## Combine private key and code signing cetificate files to PFX file
+## Combine private key and code signing certificate files to PFX file
 
 ### Generate pvk file
 Use [a pvk tool](http://products.secureserver.net/forms/pvk.zip) to convert private key file to pvk file
