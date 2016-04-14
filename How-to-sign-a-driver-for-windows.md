@@ -31,7 +31,7 @@ pvk -in private.key -topvk -out key.pvk
 ```
 
 ### Create PFX file
-Reference - [https://www.godaddy.com/help/installing-a-code-signing-certificate-in-windows-2698]()
+Reference - https://www.godaddy.com/help/installing-a-code-signing-certificate-in-windows-2698
 
 ### Export cer file from spc file
 Open spc file and export a cer file
