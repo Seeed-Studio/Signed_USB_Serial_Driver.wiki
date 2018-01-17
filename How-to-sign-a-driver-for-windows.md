@@ -1,3 +1,5 @@
+Before you try to create your own driver, you may try the tool [zadig](http://zadig.akeo.ie/) which can install generic USB drivers, such as WinUSB, libusb-win32/libusb0.sys or libusbK, to help you access USB devices.
+
 ## Overview
 1. Obtaining a driver signing certificate from GoDaddy (or Globalsign Verisign)
    1. generate a Certificate Signing Request (CSR) and private key
